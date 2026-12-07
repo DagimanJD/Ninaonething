@@ -52,7 +52,7 @@ body>*:not(.fl){position:relative;z-index:1}
 </style>
 </head>
 <body>
-<h1>I’m <b>Sorry</b></h1>
+<h1>Show<b>Me</b></h1>
 <p class="sub">Dear Nina, I wrote you something. Tap the envelope.</p>
 <div class="env" id="env" role="button" tabindex="0" aria-label="Open the envelope">
   <div class="body"></div><div class="pocket"></div><div class="flap"></div><div class="seal">💌</div>
